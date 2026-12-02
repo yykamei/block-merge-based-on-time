@@ -14,3 +14,5 @@ jobs:
         with:
           status: "success"
           aggregate: average
+          include-queue-time: true
+          mode: update
