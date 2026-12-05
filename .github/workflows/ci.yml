@@ -15,8 +15,9 @@ jobs:
           node-version: 24
           check-latest: true
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - run: npm run check
+      - run: npm run typecheck
       - run: npm test
   dependency-review:
     if: github.event_name == 'pull_request'
@@ -41,7 +42,7 @@ jobs:
           node-version: 24
           check-latest: true
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - run: npm run build
       - run: git diff --exit-code --quiet
         id: git_diff
@@ -60,7 +61,7 @@ jobs:
           node-version: 24
           check-latest: true
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - run: npm run build
       - run: git diff --exit-code --quiet
         id: git_diff

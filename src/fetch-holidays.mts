@@ -310,5 +310,7 @@ const fetchAll = async () => {
 }
 
 fetchAll()
-  .then((holidays) => writeFileSync(path.join(__dirname, "holidays.json"), `${JSON.stringify(holidays, null, 2)}\n`))
+  .then((holidays) =>
+    writeFileSync(path.join(import.meta.dirname, "holidays.json"), `${JSON.stringify(holidays, null, 2)}\n`),
+  )
   .catch((e) => console.log(e))
