@@ -4,13 +4,14 @@
   "description": "You can prevent your members from merging pull requests during the specified time.",
   "main": "dist/index.js",
   "scripts": {
-    "build": "ncc build src/main.ts",
-    "fetch-holidays": "ts-node src/fetch-holidays.ts",
+    "build": "npm run typecheck && esbuild src/main.ts --bundle --platform=node --format=cjs --target=node24 --outfile=dist/index.js",
+    "fetch-holidays": "node src/fetch-holidays.mts",
     "check": "biome check .",
     "fmt": "biome format --write .",
     "fmt:check": "biome format .",
     "lint": "biome lint .",
-    "test": "vitest run --coverage"
+    "test": "vitest run --coverage",
+    "typecheck": "tsc --noEmit"
   },
   "keywords": [],
   "author": "Yutaka Kamei",
@@ -24,10 +25,9 @@
     "@biomejs/biome": "2.6.8",
     "@types/luxon": "^3.7.6",
     "@types/node": "^26.6.6",
-    "@vercel/ncc": "^0.45.0",
     "@vitest/coverage-v8": "^5.1.1",
-    "ts-node": "^10.9.2",
-    "typescript": "^6.0.3",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
     "vitest": "^5.1.0"
   }
 }

@@ -1,6 +1,5 @@
 {
   "compilerOptions": {
-    "ignoreDeprecations": "6.0",
     "incremental": true,
     "target": "ES2022",
     "module": "ES2022",
@@ -25,7 +24,7 @@
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
 
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "types": ["node", "vitest/globals"],
     "resolveJsonModule": true,
     "rootDirs": ["src", "__tests__"],
@@ -33,10 +32,5 @@
 
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true
-  },
-  "ts-node": {
-    "compilerOptions": {
-      "module": "commonjs"
-    }
   }
 }
