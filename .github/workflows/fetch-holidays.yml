@@ -27,6 +27,9 @@ jobs:
       - run: npm run fetch-holidays
         env:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+      # src/holidays.json is bundled into dist/index.js, so include the rebuilt
+      # bundle in the update branch.
+      - run: npm run build
       # A fixed branch cannot be updated after `main` moves, so each run uses
       # a dated branch and replaces any stale open holiday pull request.
       - name: Prepare branch and close stale pull requests
