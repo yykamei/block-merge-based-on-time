@@ -5,6 +5,8 @@
     "module": "ES2022",
     "lib": ["ESNext"],
     "allowJs": false,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
     "outDir": "./dist",
     "composite": false,
 
