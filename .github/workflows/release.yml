@@ -28,6 +28,9 @@ jobs:
 
       - run: npm ci --ignore-scripts
 
+      - run: npm run build
+      - run: git diff --exit-code -- dist/index.js
+
       - name: Decide the next version
         id: version
         run: |

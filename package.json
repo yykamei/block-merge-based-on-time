@@ -7,6 +7,7 @@
     "build": "npm run typecheck && esbuild src/main.ts --bundle --platform=node --format=cjs --target=node24 --outfile=dist/index.js",
     "fetch-holidays": "node src/fetch-holidays.mts",
     "check": "biome check .",
+    "check:lockfile": "node scripts/check-lockfile-policy.ts",
     "fmt": "biome format --write .",
     "fmt:check": "biome format .",
     "lint": "biome lint .",
