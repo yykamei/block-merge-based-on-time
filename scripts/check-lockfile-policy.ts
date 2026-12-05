@@ -22,6 +22,7 @@ const ALLOWED_NATIVE_PACKAGES = [
   /^@typescript\/typescript-/,
   /^fsevents$/,
   /^lightningcss-(android|darwin|freebsd|linux|win32)-/,
+  /^napi-windows-process-start-time$/,
 ]
 
 /**
