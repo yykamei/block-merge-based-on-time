@@ -5,6 +5,12 @@ import { URL, URLSearchParams } from "node:url"
 import { DateTime } from "luxon"
 import type { HolidayEntry, Holidays } from "./types"
 
+const REQUEST_TIMEOUT_MS = 30_000
+const MAX_RESPONSE_BYTES = 1_000_000
+
+const isTimeoutError = (error: unknown): boolean =>
+  error instanceof Error && (error.name === "AbortError" || error.name === "TimeoutError")
+
 const calendars = {
   Andorra: "en.ad#holiday@group.v.calendar.google.com",
   "United Arab Emirates": "en.ae#holiday@group.v.calendar.google.com",
@@ -240,25 +246,24 @@ const calendars = {
   Zimbabwe: "en.zw#holiday@group.v.calendar.google.com",
 }
 
-const now = DateTime.now().setZone("UTC")
-
-// biome-ignore lint/complexity/useLiteralKeys: noPropertyAccessFromIndexSignature in tsconfig requires bracket notation
-const apiKey = process.env["GOOGLE_API_KEY"]
-if (apiKey == null) {
-  throw new Error("You must set GOOGLE_API_KEY to run this script.")
+interface FetchOptions {
+  readonly apiKey: string
+  readonly now: DateTime
+  readonly timeoutMs?: number
+  readonly maxResponseBytes?: number
 }
 
-const url = (calendarId: string) => {
+const url = (calendarId: string, options: FetchOptions) => {
   const u = new URL(`https://www.googleapis.com/calendar/v3/calendars/${encodeURIComponent(calendarId)}/events`)
   const params = new URLSearchParams([
-    ["key", apiKey],
+    ["key", options.apiKey],
     ["orderBy", "startTime"],
     ["singleEvents", "true"],
-    ["timeMin", now.startOf("year").toString()],
+    ["timeMin", options.now.startOf("year").toString()],
     [
       "timeMax",
-      now
-        .set({ year: now.year + 1 })
+      options.now
+        .set({ year: options.now.year + 1 })
         .endOf("year")
         .toString(),
     ],
@@ -268,19 +273,44 @@ const url = (calendarId: string) => {
   return u
 }
 
-const fetch = (region: string, calendarId: string): Promise<HolidayEntry[]> => {
+/**
+ * Fetches one Google Calendar and returns its holiday entries.
+ *
+ * Rejects on non-200 responses, request errors, timeouts, and responses larger
+ * than `maxResponseBytes`, so callers can fail the workflow instead of writing
+ * stale holidays.
+ *
+ * ```ts
+ * const entries = await fetchCalendar("Japan", calendarId, { apiKey, now: DateTime.now() })
+ * ```
+ */
+export const fetchCalendar = (region: string, calendarId: string, options: FetchOptions): Promise<HolidayEntry[]> => {
   return new Promise((resolve, reject) => {
-    https.get(url(calendarId), (res) => {
-      const { statusMessage, statusCode } = res
+    const timeoutMs = options.timeoutMs ?? REQUEST_TIMEOUT_MS
+    const request = https.get(url(calendarId, options), { signal: AbortSignal.timeout(timeoutMs) }, (response) => {
+      response.on("error", (error) => {
+        reject(isTimeoutError(error) ? new Error(`Request timed out after ${timeoutMs}ms`) : error)
+      })
+
+      const { statusMessage, statusCode } = response
       if (statusCode !== 200) {
-        res.resume()
-        return reject(new Error(`[${statusCode}] Something wrong happened with the message "${statusMessage}"`))
+        response.destroy()
+        reject(new Error(`[${statusCode}] Something wrong happened with the message "${statusMessage}"`))
+        return
       }
+
       let data = ""
-      res.on("data", (chunk) => {
+      let size = 0
+      response.on("data", (chunk: Buffer | string) => {
+        size += Buffer.byteLength(chunk)
+        if (size > (options.maxResponseBytes ?? MAX_RESPONSE_BYTES)) {
+          reject(new Error(`Response exceeded ${options.maxResponseBytes ?? MAX_RESPONSE_BYTES} bytes`))
+          response.destroy()
+          return
+        }
         data += chunk
       })
-      res.on("end", () => {
+      response.on("end", () => {
         try {
           // biome-ignore lint/suspicious/noExplicitAny: JSON.parse returns unknown structure from external API
           const parsedData: any = JSON.parse(data)
@@ -298,19 +328,40 @@ const fetch = (region: string, calendarId: string): Promise<HolidayEntry[]> => {
         }
       })
     })
+
+    request.on("error", (error) => {
+      reject(isTimeoutError(error) ? new Error(`Request timed out after ${timeoutMs}ms`) : error)
+    })
   })
 }
 
-const fetchAll = async () => {
+const fetchAll = async (options: FetchOptions) => {
   const holidays: Holidays = {}
   for (const [region, calendarId] of Object.entries(calendars)) {
-    holidays[region] = await fetch(region, calendarId)
+    holidays[region] = await fetchCalendar(region, calendarId, options)
   }
   return holidays
 }
 
-fetchAll()
-  .then((holidays) =>
-    writeFileSync(path.join(import.meta.dirname, "holidays.json"), `${JSON.stringify(holidays, null, 2)}\n`),
-  )
-  .catch((e) => console.log(e))
+const main = async (): Promise<void> => {
+  // biome-ignore lint/complexity/useLiteralKeys: noPropertyAccessFromIndexSignature in tsconfig requires bracket notation
+  const apiKey = process.env["GOOGLE_API_KEY"]
+  if (apiKey == null) {
+    throw new Error("You must set GOOGLE_API_KEY to run this script.")
+  }
+
+  const now = DateTime.now().setZone("UTC")
+  const holidays = await fetchAll({ apiKey, now })
+  writeFileSync(path.join(import.meta.dirname, "holidays.json"), `${JSON.stringify(holidays, null, 2)}\n`)
+}
+
+const isMain = (import.meta as { main?: boolean }).main
+if (isMain === undefined) {
+  throw new Error("This script requires Node.js 22.18 or later.")
+}
+if (isMain) {
+  main().catch((error) => {
+    console.error(error)
+    process.exitCode = 1
+  })
+}
