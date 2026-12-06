@@ -25,6 +25,7 @@ describe("findLockfilePolicyViolations", () => {
       "node_modules/@typescript/typescript-linux-x64": { os: ["linux"], cpu: ["x64"] },
       "node_modules/fsevents": { os: ["darwin"], cpu: ["x64"] },
       "node_modules/lightningcss-linux-x64-gnu": { os: ["linux"], cpu: ["x64"] },
+      "node_modules/napi-windows-process-start-time": { os: ["win32"], cpu: ["x64"] },
     })
 
     expect(violations).toEqual([])
@@ -94,6 +95,14 @@ describe("findLockfilePolicyViolations", () => {
     })
 
     expect(violations).toEqual(["unexpected native package: lightningcss-evil"])
+  })
+
+  it("requires the exact name of the win32 native helper", () => {
+    const violations = findLockfilePolicyViolations({
+      "node_modules/napi-windows-process-start-time-helper": { os: ["win32"] },
+    })
+
+    expect(violations).toEqual(["unexpected native package: napi-windows-process-start-time-helper"])
   })
 
   it("ignores the root package entry", () => {
