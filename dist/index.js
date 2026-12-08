@@ -41174,6 +41174,10 @@ var holidays_default = {
     },
     {
       region: "Ecuador",
+      date: "2026-12-06"
+    },
+    {
+      region: "Ecuador",
       date: "2026-12-25"
     },
     {
