@@ -56238,6 +56238,10 @@ var holidays_default = {
     },
     {
       region: "Montserrat",
+      date: "2026-07-08"
+    },
+    {
+      region: "Montserrat",
       date: "2026-08-03"
     },
     {
@@ -56283,6 +56287,10 @@ var holidays_default = {
     {
       region: "Montserrat",
       date: "2027-06-21"
+    },
+    {
+      region: "Montserrat",
+      date: "2027-07-14"
     },
     {
       region: "Montserrat",
