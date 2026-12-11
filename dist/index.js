@@ -62702,6 +62702,10 @@ var holidays_default = {
     },
     {
       region: "Singapore",
+      date: "2027-02-08"
+    },
+    {
+      region: "Singapore",
       date: "2027-02-14"
     },
     {
