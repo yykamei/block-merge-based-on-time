@@ -23,7 +23,7 @@
     "luxon": "^3.7.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@types/luxon": "^3.7.6",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.1",
