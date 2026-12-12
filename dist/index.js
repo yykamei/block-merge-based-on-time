@@ -47230,6 +47230,10 @@ var holidays_default = {
     },
     {
       region: "Iraq",
+      date: "2026-12-10"
+    },
+    {
+      region: "Iraq",
       date: "2026-12-25"
     },
     {
@@ -47307,6 +47311,10 @@ var holidays_default = {
     {
       region: "Iraq",
       date: "2027-10-03"
+    },
+    {
+      region: "Iraq",
+      date: "2027-12-10"
     },
     {
       region: "Iraq",
@@ -47461,6 +47469,10 @@ var holidays_default = {
     {
       region: "Iran",
       date: "2026-11-13"
+    },
+    {
+      region: "Iran",
+      date: "2026-12-09"
     },
     {
       region: "Iran",
