@@ -67388,6 +67388,10 @@ var holidays_default = {
     },
     {
       region: "Trinidad & Tobago",
+      date: "2027-10-28"
+    },
+    {
+      region: "Trinidad & Tobago",
       date: "2027-12-24"
     },
     {
