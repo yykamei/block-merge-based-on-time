@@ -34128,6 +34128,10 @@ var holidays_default = {
     },
     {
       region: "Bangladesh",
+      date: "2027-01-24"
+    },
+    {
+      region: "Bangladesh",
       date: "2027-02-08"
     },
     {
@@ -34136,7 +34140,15 @@ var holidays_default = {
     },
     {
       region: "Bangladesh",
+      date: "2027-02-11"
+    },
+    {
+      region: "Bangladesh",
       date: "2027-02-14"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-02-20"
     },
     {
       region: "Bangladesh",
@@ -34145,6 +34157,26 @@ var holidays_default = {
     {
       region: "Bangladesh",
       date: "2027-03-02"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-03-05"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-03-06"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-03-07"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-03-08"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-03-09"
     },
     {
       region: "Bangladesh",
@@ -34161,6 +34193,10 @@ var holidays_default = {
     {
       region: "Bangladesh",
       date: "2027-03-13"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-03-22"
     },
     {
       region: "Bangladesh",
@@ -34188,6 +34224,10 @@ var holidays_default = {
     },
     {
       region: "Bangladesh",
+      date: "2027-04-04"
+    },
+    {
+      region: "Bangladesh",
       date: "2027-04-13"
     },
     {
@@ -34201,6 +34241,14 @@ var holidays_default = {
     {
       region: "Bangladesh",
       date: "2027-05-09"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-05-15"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-05-16"
     },
     {
       region: "Bangladesh",
@@ -34224,7 +34272,7 @@ var holidays_default = {
     },
     {
       region: "Bangladesh",
-      date: "2027-06-15"
+      date: "2027-06-16"
     },
     {
       region: "Bangladesh",
@@ -34248,7 +34296,39 @@ var holidays_default = {
     },
     {
       region: "Bangladesh",
+      date: "2027-08-25"
+    },
+    {
+      region: "Bangladesh",
       date: "2027-09-13"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-09-30"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-10-07"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-10-08"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-10-09"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-10-10"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-10-14"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-10-28"
     },
     {
       region: "Bangladesh",
@@ -63820,6 +63900,10 @@ var holidays_default = {
     },
     {
       region: "South Korea",
+      date: "2026-12-03"
+    },
+    {
+      region: "South Korea",
       date: "2026-12-24"
     },
     {
@@ -63929,6 +64013,10 @@ var holidays_default = {
     {
       region: "South Korea",
       date: "2027-10-11"
+    },
+    {
+      region: "South Korea",
+      date: "2027-12-03"
     },
     {
       region: "South Korea",
