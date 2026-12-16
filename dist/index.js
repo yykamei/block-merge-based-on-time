@@ -37460,6 +37460,10 @@ var holidays_default = {
     },
     {
       region: "Congo - Kinshasa",
+      date: "2026-12-14"
+    },
+    {
+      region: "Congo - Kinshasa",
       date: "2026-12-24"
     },
     {
@@ -44274,7 +44278,7 @@ var holidays_default = {
     },
     {
       region: "Gibraltar",
-      date: "2027-06-21"
+      date: "2027-06-14"
     },
     {
       region: "Gibraltar",
@@ -50812,7 +50816,15 @@ var holidays_default = {
     },
     {
       region: "Kuwait",
+      date: "2027-01-03"
+    },
+    {
+      region: "Kuwait",
       date: "2027-01-06"
+    },
+    {
+      region: "Kuwait",
+      date: "2027-01-07"
     },
     {
       region: "Kuwait",
@@ -54914,7 +54926,7 @@ var holidays_default = {
     },
     {
       region: "North Macedonia",
-      date: "2027-03-10"
+      date: "2027-03-09"
     },
     {
       region: "North Macedonia",
@@ -54962,7 +54974,7 @@ var holidays_default = {
     },
     {
       region: "North Macedonia",
-      date: "2027-05-17"
+      date: "2027-05-16"
     },
     {
       region: "North Macedonia",
@@ -66926,7 +66938,7 @@ var holidays_default = {
     },
     {
       region: "Turkmenistan",
-      date: "2027-03-10"
+      date: "2027-03-09"
     },
     {
       region: "Turkmenistan",
