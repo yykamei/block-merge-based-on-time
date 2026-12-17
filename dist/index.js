@@ -47560,6 +47560,10 @@ var holidays_default = {
     },
     {
       region: "Iran",
+      date: "2026-12-12"
+    },
+    {
+      region: "Iran",
       date: "2026-12-23"
     },
     {
@@ -54016,6 +54020,14 @@ var holidays_default = {
     },
     {
       region: "Montenegro",
+      date: "2026-12-14"
+    },
+    {
+      region: "Montenegro",
+      date: "2026-12-15"
+    },
+    {
+      region: "Montenegro",
       date: "2026-12-24"
     },
     {
@@ -54875,6 +54887,10 @@ var holidays_default = {
     {
       region: "North Macedonia",
       date: "2026-12-08"
+    },
+    {
+      region: "North Macedonia",
+      date: "2026-12-14"
     },
     {
       region: "North Macedonia",
@@ -61501,6 +61517,18 @@ var holidays_default = {
     {
       region: "Serbia",
       date: "2026-11-11"
+    },
+    {
+      region: "Serbia",
+      date: "2026-12-13"
+    },
+    {
+      region: "Serbia",
+      date: "2026-12-14"
+    },
+    {
+      region: "Serbia",
+      date: "2026-12-15"
     },
     {
       region: "Serbia",
