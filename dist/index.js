@@ -34264,7 +34264,23 @@ var holidays_default = {
     },
     {
       region: "Bangladesh",
+      date: "2027-05-19"
+    },
+    {
+      region: "Bangladesh",
       date: "2027-05-20"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-05-20"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-05-21"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-05-21"
     },
     {
       region: "Bangladesh",
@@ -34284,7 +34300,11 @@ var holidays_default = {
     },
     {
       region: "Bangladesh",
-      date: "2027-07-30"
+      date: "2027-07-18"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-07-28"
     },
     {
       region: "Bangladesh",
@@ -34301,6 +34321,10 @@ var holidays_default = {
     {
       region: "Bangladesh",
       date: "2027-09-13"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-09-15"
     },
     {
       region: "Bangladesh",
@@ -34321,6 +34345,10 @@ var holidays_default = {
     {
       region: "Bangladesh",
       date: "2027-10-10"
+    },
+    {
+      region: "Bangladesh",
+      date: "2027-10-14"
     },
     {
       region: "Bangladesh",
@@ -57510,6 +57538,10 @@ var holidays_default = {
     },
     {
       region: "Niger",
+      date: "2026-12-22"
+    },
+    {
+      region: "Niger",
       date: "2026-12-25"
     },
     {
@@ -58939,6 +58971,10 @@ var holidays_default = {
     {
       region: "Panama",
       date: "2026-12-20"
+    },
+    {
+      region: "Panama",
+      date: "2026-12-21"
     },
     {
       region: "Panama",
@@ -60541,6 +60577,10 @@ var holidays_default = {
     {
       region: "Puerto Rico",
       date: "2027-01-01"
+    },
+    {
+      region: "Puerto Rico",
+      date: "2027-01-05"
     },
     {
       region: "Puerto Rico",
