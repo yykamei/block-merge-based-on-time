@@ -49624,6 +49624,10 @@ var holidays_default = {
     },
     {
       region: "Jordan",
+      date: "2026-12-24"
+    },
+    {
+      region: "Jordan",
       date: "2026-12-25"
     },
     {
