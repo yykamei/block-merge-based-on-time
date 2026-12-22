@@ -32524,6 +32524,10 @@ var holidays_default = {
     },
     {
       region: "Argentina",
+      date: "2026-12-24"
+    },
+    {
+      region: "Argentina",
       date: "2026-12-25"
     },
     {
@@ -32665,6 +32669,10 @@ var holidays_default = {
     {
       region: "Argentina",
       date: "2027-12-08"
+    },
+    {
+      region: "Argentina",
+      date: "2027-12-24"
     },
     {
       region: "Argentina",
@@ -57907,6 +57915,10 @@ var holidays_default = {
     {
       region: "Nigeria",
       date: "2026-12-26"
+    },
+    {
+      region: "Nigeria",
+      date: "2026-12-28"
     },
     {
       region: "Nigeria",
