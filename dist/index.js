@@ -33439,6 +33439,130 @@ var holidays_default = {
     {
       region: "Azerbaijan",
       date: "2026-12-31"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-01-01"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-01-02"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-01-04"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-01-20"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-02-08"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-03-08"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-03-09"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-03-10"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-03-20"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-03-21"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-03-22"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-03-23"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-03-24"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-03-25"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-03-26"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-05-09"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-05-10"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-05-16"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-05-17"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-05-18"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-05-28"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-06-15"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-06-26"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-06-28"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-10-18"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-11-08"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-11-09"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-11-12"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-11-17"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-12-31"
+    },
+    {
+      region: "Azerbaijan",
+      date: "2027-12-31"
     }
   ],
   "Bosnia & Herzegovina": [
@@ -42294,6 +42418,10 @@ var holidays_default = {
     },
     {
       region: "Fiji",
+      date: "2027-02-03"
+    },
+    {
+      region: "Fiji",
       date: "2027-03-26"
     },
     {
@@ -47600,6 +47728,10 @@ var holidays_default = {
     },
     {
       region: "Iran",
+      date: "2026-12-22"
+    },
+    {
+      region: "Iran",
       date: "2026-12-23"
     },
     {
@@ -50033,6 +50165,10 @@ var holidays_default = {
     {
       region: "Kyrgyzstan",
       date: "2027-01-07"
+    },
+    {
+      region: "Kyrgyzstan",
+      date: "2027-01-08"
     },
     {
       region: "Kyrgyzstan",
@@ -61318,6 +61454,10 @@ var holidays_default = {
     },
     {
       region: "Romania",
+      date: "2027-01-08"
+    },
+    {
+      region: "Romania",
       date: "2027-01-24"
     },
     {
@@ -61394,6 +61534,10 @@ var holidays_default = {
     },
     {
       region: "Romania",
+      date: "2027-05-31"
+    },
+    {
+      region: "Romania",
       date: "2027-06-01"
     },
     {
@@ -61419,6 +61563,10 @@ var holidays_default = {
     {
       region: "Romania",
       date: "2027-08-15"
+    },
+    {
+      region: "Romania",
+      date: "2027-11-29"
     },
     {
       region: "Romania",
@@ -69632,10 +69780,6 @@ var holidays_default = {
     },
     {
       region: "Venezuela",
-      date: "2026-05-15"
-    },
-    {
-      region: "Venezuela",
       date: "2026-05-18"
     },
     {
@@ -69681,6 +69825,10 @@ var holidays_default = {
     {
       region: "Venezuela",
       date: "2026-09-11"
+    },
+    {
+      region: "Venezuela",
+      date: "2026-09-14"
     },
     {
       region: "Venezuela",
@@ -69736,7 +69884,19 @@ var holidays_default = {
     },
     {
       region: "Venezuela",
+      date: "2027-01-06"
+    },
+    {
+      region: "Venezuela",
+      date: "2027-01-11"
+    },
+    {
+      region: "Venezuela",
       date: "2027-01-14"
+    },
+    {
+      region: "Venezuela",
+      date: "2027-01-18"
     },
     {
       region: "Venezuela",
@@ -69780,11 +69940,19 @@ var holidays_default = {
     },
     {
       region: "Venezuela",
-      date: "2027-05-15"
+      date: "2027-05-09"
+    },
+    {
+      region: "Venezuela",
+      date: "2027-05-10"
     },
     {
       region: "Venezuela",
       date: "2027-05-27"
+    },
+    {
+      region: "Venezuela",
+      date: "2027-05-31"
     },
     {
       region: "Venezuela",
@@ -69793,6 +69961,10 @@ var holidays_default = {
     {
       region: "Venezuela",
       date: "2027-06-24"
+    },
+    {
+      region: "Venezuela",
+      date: "2027-06-28"
     },
     {
       region: "Venezuela",
@@ -69828,6 +70000,10 @@ var holidays_default = {
     },
     {
       region: "Venezuela",
+      date: "2027-10-25"
+    },
+    {
+      region: "Venezuela",
       date: "2027-10-26"
     },
     {
@@ -69844,11 +70020,19 @@ var holidays_default = {
     },
     {
       region: "Venezuela",
+      date: "2027-11-22"
+    },
+    {
+      region: "Venezuela",
       date: "2027-11-27"
     },
     {
       region: "Venezuela",
       date: "2027-12-08"
+    },
+    {
+      region: "Venezuela",
+      date: "2027-12-13"
     },
     {
       region: "Venezuela",
