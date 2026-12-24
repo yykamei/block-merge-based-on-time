@@ -39998,7 +39998,15 @@ var holidays_default = {
     },
     {
       region: "Cape Verde",
+      date: "2026-12-24"
+    },
+    {
+      region: "Cape Verde",
       date: "2026-12-25"
+    },
+    {
+      region: "Cape Verde",
+      date: "2026-12-31"
     },
     {
       region: "Cape Verde",
@@ -40058,7 +40066,15 @@ var holidays_default = {
     },
     {
       region: "Cape Verde",
+      date: "2027-12-24"
+    },
+    {
+      region: "Cape Verde",
       date: "2027-12-25"
+    },
+    {
+      region: "Cape Verde",
+      date: "2027-12-31"
     }
   ],
   Cura\u00E7ao: [
@@ -44694,6 +44710,10 @@ var holidays_default = {
     },
     {
       region: "Gambia",
+      date: "2026-12-26"
+    },
+    {
+      region: "Gambia",
       date: "2027-01-01"
     },
     {
@@ -45526,7 +45546,15 @@ var holidays_default = {
     },
     {
       region: "Guam",
+      date: "2026-12-24"
+    },
+    {
+      region: "Guam",
       date: "2026-12-25"
+    },
+    {
+      region: "Guam",
+      date: "2026-12-31"
     },
     {
       region: "Guam",
@@ -45628,7 +45656,15 @@ var holidays_default = {
     },
     {
       region: "Guinea-Bissau",
+      date: "2026-12-24"
+    },
+    {
+      region: "Guinea-Bissau",
       date: "2026-12-25"
+    },
+    {
+      region: "Guinea-Bissau",
+      date: "2026-12-31"
     },
     {
       region: "Guinea-Bissau",
@@ -45668,7 +45704,15 @@ var holidays_default = {
     },
     {
       region: "Guinea-Bissau",
+      date: "2027-12-24"
+    },
+    {
+      region: "Guinea-Bissau",
       date: "2027-12-25"
+    },
+    {
+      region: "Guinea-Bissau",
+      date: "2027-12-31"
     }
   ],
   Guyana: [
@@ -45913,6 +45957,10 @@ var holidays_default = {
     {
       region: "Honduras",
       date: "2026-10-21"
+    },
+    {
+      region: "Honduras",
+      date: "2026-12-24"
     },
     {
       region: "Honduras",
@@ -57324,6 +57372,10 @@ var holidays_default = {
     },
     {
       region: "Mozambique",
+      date: "2026-12-24"
+    },
+    {
+      region: "Mozambique",
       date: "2026-12-25"
     },
     {
@@ -67846,6 +67898,10 @@ var holidays_default = {
     },
     {
       region: "Turkey",
+      date: "2027-03-08"
+    },
+    {
+      region: "Turkey",
       date: "2027-03-09"
     },
     {
@@ -67855,10 +67911,6 @@ var holidays_default = {
     {
       region: "Turkey",
       date: "2027-03-11"
-    },
-    {
-      region: "Turkey",
-      date: "2027-03-12"
     },
     {
       region: "Turkey",
@@ -70288,6 +70340,10 @@ var holidays_default = {
     },
     {
       region: "U.S. Virgin Islands",
+      date: "2026-12-24"
+    },
+    {
+      region: "U.S. Virgin Islands",
       date: "2026-12-25"
     },
     {
@@ -70301,6 +70357,10 @@ var holidays_default = {
     {
       region: "U.S. Virgin Islands",
       date: "2027-01-01"
+    },
+    {
+      region: "U.S. Virgin Islands",
+      date: "2027-01-04"
     },
     {
       region: "U.S. Virgin Islands",
@@ -70389,6 +70449,10 @@ var holidays_default = {
     {
       region: "U.S. Virgin Islands",
       date: "2027-11-25"
+    },
+    {
+      region: "U.S. Virgin Islands",
+      date: "2027-12-24"
     },
     {
       region: "U.S. Virgin Islands",
