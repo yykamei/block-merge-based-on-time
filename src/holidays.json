@@ -9148,7 +9148,15 @@
     },
     {
       "region": "Cape Verde",
+      "date": "2026-12-24"
+    },
+    {
+      "region": "Cape Verde",
       "date": "2026-12-25"
+    },
+    {
+      "region": "Cape Verde",
+      "date": "2026-12-31"
     },
     {
       "region": "Cape Verde",
@@ -9208,7 +9216,15 @@
     },
     {
       "region": "Cape Verde",
+      "date": "2027-12-24"
+    },
+    {
+      "region": "Cape Verde",
       "date": "2027-12-25"
+    },
+    {
+      "region": "Cape Verde",
+      "date": "2027-12-31"
     }
   ],
   "Curaçao": [
@@ -13844,6 +13860,10 @@
     },
     {
       "region": "Gambia",
+      "date": "2026-12-26"
+    },
+    {
+      "region": "Gambia",
       "date": "2027-01-01"
     },
     {
@@ -14676,7 +14696,15 @@
     },
     {
       "region": "Guam",
+      "date": "2026-12-24"
+    },
+    {
+      "region": "Guam",
       "date": "2026-12-25"
+    },
+    {
+      "region": "Guam",
+      "date": "2026-12-31"
     },
     {
       "region": "Guam",
@@ -14778,7 +14806,15 @@
     },
     {
       "region": "Guinea-Bissau",
+      "date": "2026-12-24"
+    },
+    {
+      "region": "Guinea-Bissau",
       "date": "2026-12-25"
+    },
+    {
+      "region": "Guinea-Bissau",
+      "date": "2026-12-31"
     },
     {
       "region": "Guinea-Bissau",
@@ -14818,7 +14854,15 @@
     },
     {
       "region": "Guinea-Bissau",
+      "date": "2027-12-24"
+    },
+    {
+      "region": "Guinea-Bissau",
       "date": "2027-12-25"
+    },
+    {
+      "region": "Guinea-Bissau",
+      "date": "2027-12-31"
     }
   ],
   "Guyana": [
@@ -15063,6 +15107,10 @@
     {
       "region": "Honduras",
       "date": "2026-10-21"
+    },
+    {
+      "region": "Honduras",
+      "date": "2026-12-24"
     },
     {
       "region": "Honduras",
@@ -26474,6 +26522,10 @@
     },
     {
       "region": "Mozambique",
+      "date": "2026-12-24"
+    },
+    {
+      "region": "Mozambique",
       "date": "2026-12-25"
     },
     {
@@ -36996,6 +37048,10 @@
     },
     {
       "region": "Turkey",
+      "date": "2027-03-08"
+    },
+    {
+      "region": "Turkey",
       "date": "2027-03-09"
     },
     {
@@ -37005,10 +37061,6 @@
     {
       "region": "Turkey",
       "date": "2027-03-11"
-    },
-    {
-      "region": "Turkey",
-      "date": "2027-03-12"
     },
     {
       "region": "Turkey",
@@ -39438,6 +39490,10 @@
     },
     {
       "region": "U.S. Virgin Islands",
+      "date": "2026-12-24"
+    },
+    {
+      "region": "U.S. Virgin Islands",
       "date": "2026-12-25"
     },
     {
@@ -39451,6 +39507,10 @@
     {
       "region": "U.S. Virgin Islands",
       "date": "2027-01-01"
+    },
+    {
+      "region": "U.S. Virgin Islands",
+      "date": "2027-01-04"
     },
     {
       "region": "U.S. Virgin Islands",
@@ -39539,6 +39599,10 @@
     {
       "region": "U.S. Virgin Islands",
       "date": "2027-11-25"
+    },
+    {
+      "region": "U.S. Virgin Islands",
+      "date": "2027-12-24"
     },
     {
       "region": "U.S. Virgin Islands",
