@@ -47530,6 +47530,10 @@ var holidays_default = {
     },
     {
       region: "Iraq",
+      date: "2026-12-24"
+    },
+    {
+      region: "Iraq",
       date: "2026-12-25"
     },
     {
@@ -57746,6 +57750,10 @@ var holidays_default = {
     },
     {
       region: "Niger",
+      date: "2026-12-27"
+    },
+    {
+      region: "Niger",
       date: "2027-01-01"
     },
     {
@@ -64996,7 +65004,15 @@ var holidays_default = {
     },
     {
       region: "S\xE3o Tom\xE9 & Pr\xEDncipe",
+      date: "2026-12-24"
+    },
+    {
+      region: "S\xE3o Tom\xE9 & Pr\xEDncipe",
       date: "2026-12-25"
+    },
+    {
+      region: "S\xE3o Tom\xE9 & Pr\xEDncipe",
+      date: "2026-12-31"
     },
     {
       region: "S\xE3o Tom\xE9 & Pr\xEDncipe",
@@ -65664,7 +65680,15 @@ var holidays_default = {
     },
     {
       region: "Syria",
+      date: "2026-12-24"
+    },
+    {
+      region: "Syria",
       date: "2026-12-25"
+    },
+    {
+      region: "Syria",
+      date: "2026-12-31"
     },
     {
       region: "Syria",
