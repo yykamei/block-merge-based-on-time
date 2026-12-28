@@ -34978,6 +34978,10 @@ var holidays_default = {
     },
     {
       region: "Bahrain",
+      date: "2027-01-03"
+    },
+    {
+      region: "Bahrain",
       date: "2027-02-08"
     },
     {
@@ -36812,11 +36816,23 @@ var holidays_default = {
     },
     {
       region: "Botswana",
+      date: "2026-12-24"
+    },
+    {
+      region: "Botswana",
       date: "2026-12-25"
     },
     {
       region: "Botswana",
       date: "2026-12-26"
+    },
+    {
+      region: "Botswana",
+      date: "2026-12-28"
+    },
+    {
+      region: "Botswana",
+      date: "2026-12-31"
     },
     {
       region: "Botswana",
@@ -36876,6 +36892,10 @@ var holidays_default = {
     },
     {
       region: "Botswana",
+      date: "2027-12-24"
+    },
+    {
+      region: "Botswana",
       date: "2027-12-25"
     },
     {
@@ -36885,6 +36905,10 @@ var holidays_default = {
     {
       region: "Botswana",
       date: "2027-12-27"
+    },
+    {
+      region: "Botswana",
+      date: "2027-12-31"
     }
   ],
   Belarus: [
@@ -51255,6 +51279,10 @@ var holidays_default = {
     {
       region: "Cayman Islands",
       date: "2027-07-05"
+    },
+    {
+      region: "Cayman Islands",
+      date: "2027-10-11"
     },
     {
       region: "Cayman Islands",
@@ -65811,6 +65839,10 @@ var holidays_default = {
     {
       region: "Eswatini",
       date: "2026-12-26"
+    },
+    {
+      region: "Eswatini",
+      date: "2026-12-27"
     },
     {
       region: "Eswatini",
