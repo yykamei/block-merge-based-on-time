@@ -38902,6 +38902,10 @@ var holidays_default = {
     },
     {
       region: "Chile",
+      date: "2027-09-17"
+    },
+    {
+      region: "Chile",
       date: "2027-09-18"
     },
     {
