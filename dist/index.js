@@ -57416,6 +57416,10 @@ var holidays_default = {
     },
     {
       region: "Mozambique",
+      date: "2026-12-31"
+    },
+    {
+      region: "Mozambique",
       date: "2027-01-01"
     },
     {
@@ -57449,6 +57453,10 @@ var holidays_default = {
     {
       region: "Mozambique",
       date: "2027-12-25"
+    },
+    {
+      region: "Mozambique",
+      date: "2027-12-31"
     }
   ],
   Namibia: [
